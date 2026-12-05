@@ -1,0 +1,55 @@
+Trading Terminal
+Copyright 2026 Superior Trade
+
+This product includes software developed at Superior Trade, licensed under the
+Apache License, Version 2.0 (see LICENSE).
+
+--------------------------------------------------------------------------------
+TradingView Advanced Charts
+--------------------------------------------------------------------------------
+
+This project integrates with TradingView's Advanced Charts library, which is NOT
+included in this repository and is NOT covered by the Apache License above.
+
+The library is licensed by TradingView Inc. directly to each user, free of charge,
+under terms that prohibit redistribution. You must obtain your own copy:
+
+    https://www.tradingview.com/advanced-charts/
+
+Installation instructions are in docs/charting-library.md. The integration code in
+components/chart/ is ours and is Apache-2.0 licensed; the library it calls into is
+not.
+
+--------------------------------------------------------------------------------
+TradingView Lightweight Charts
+--------------------------------------------------------------------------------
+
+The preview chart uses TradingView's Lightweight Charts, which IS included (via npm)
+and is licensed under Apache License 2.0:
+
+    https://github.com/tradingview/lightweight-charts
+
+Its licence requires attribution to TradingView as the product creator and a link to
+https://www.tradingview.com on public pages that use it. The chart renders
+TradingView's attribution logo for this reason; do not disable it.
+
+--------------------------------------------------------------------------------
+Third-party dependencies
+--------------------------------------------------------------------------------
+
+Runtime and build dependencies are declared in package.json and installed from npm,
+each under its own license. Notable ones:
+
+  Next.js, React                  MIT
+  Drizzle ORM, drizzle-kit        Apache-2.0
+  PGlite (@electric-sql/pglite)   Apache-2.0
+  node-postgres (pg)              MIT
+  Vercel AI SDK (ai, @ai-sdk/*)   Apache-2.0
+  @nktkas/hyperliquid             MIT
+  @privy-io/react-auth            Apache-2.0
+  Tailwind CSS                    MIT
+  Sentry SDK (@sentry/nextjs)     MIT
+  lightweight-charts              Apache-2.0 (attribution required)
+
+Run `npm ls --all` or inspect node_modules for the complete set and their license
+texts.
